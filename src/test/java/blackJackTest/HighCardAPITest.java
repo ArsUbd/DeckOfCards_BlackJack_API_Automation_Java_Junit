@@ -25,6 +25,7 @@ public class HighCardAPITest {
             cardValueMap.put(ranks[i], i + 2);  // Assign card values: 2-14
         }
     }
+    //added comment
 
     @Test
     public void testHighCardGame() {
